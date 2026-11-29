@@ -126,3 +126,30 @@ footer{width:min(1320px,calc(100% - 64px));margin:auto;padding:23px 0 28px;borde
 .prelaunch-label{font-size:8px;font-weight:700;letter-spacing:1.2px;color:#6b7770}
 .catalogue-disclaimer{margin:-8px 0 20px;color:#78847b;font-size:10px;line-height:1.6}
 @media(max-width:680px){.header-status{font-size:7px;padding:8px 9px}}
+
+
+/* Supplier-facing pre-launch sections */
+.partner-section{display:grid;grid-template-columns:.8fr 1.2fr;gap:8%;padding:72px 7%;margin:0 0 28px;background:#f0f2ed;border:1px solid #e1e5de}
+.partner-heading h2{font:750 clamp(38px,4.4vw,56px)/1.02 "Manrope";letter-spacing:-2.7px;margin:0 0 18px;color:#1c3028}
+.partner-heading h2 em{font-family:Georgia,serif;font-weight:400;color:#647c6b}
+.partner-heading>p:last-child{max-width:390px;color:#69766d;font-size:12px;line-height:1.9}
+.partner-details{display:grid;grid-template-columns:1fr;align-content:center}
+.partner-details>div{display:grid;grid-template-columns:36px 130px 1fr;gap:14px;align-items:start;padding:17px 0;border-bottom:1px solid #d8ded5}
+.partner-details>div:first-child{border-top:1px solid #d8ded5}
+.partner-details span,.launch-checklist li span{font-size:9px;letter-spacing:1px;color:#849287}
+.partner-details strong{font:700 13px "Manrope";color:#2c4235}
+.partner-details p{margin:0;color:#6b786f;font-size:10px;line-height:1.8}
+.launch-checklist{display:grid;grid-template-columns:.8fr 1.2fr;gap:8%;padding:42px 7% 66px}
+.launch-checklist h2{font:700 29px "Manrope";letter-spacing:-1.3px;margin:0;color:#1d3028}
+.launch-checklist ul{list-style:none;padding:0;margin:0}
+.launch-checklist li{display:flex;gap:15px;padding:12px 0;border-bottom:1px solid #e1e5de;color:#627067;font-size:11px;line-height:1.6}
+footer nav{display:flex;gap:18px;flex-wrap:wrap}
+footer nav a{font-size:8px;letter-spacing:1px}
+footer nav a:hover{text-decoration:underline}
+@media(max-width:680px){
+.partner-section,.launch-checklist{grid-template-columns:1fr;gap:25px;padding:35px 22px}
+.partner-details>div{grid-template-columns:25px 1fr;gap:8px 12px}
+.partner-details p{grid-column:2}
+.launch-checklist{padding:30px 18px 48px}
+footer nav{width:100%;gap:13px}
+}
