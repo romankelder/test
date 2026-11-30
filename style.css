@@ -161,3 +161,36 @@ footer nav{width:100%;gap:13px}
 .future-product p{margin:0;max-width:620px;color:#6b786f;font-size:10px;line-height:1.8}
 .future-tag{padding:9px 11px;border:1px solid #d3dbd1;white-space:nowrap}
 @media(max-width:680px){.future-product{grid-template-columns:1fr;gap:12px;padding:19px}.future-tag{justify-self:start;white-space:normal}}
+
+/* Interactive product tier list */
+.tierlist-section{padding:70px 0 78px;border-top:1px solid #e0e4dd}
+.tierlist-heading{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:25px}
+.tierlist-heading h2{font:700 clamp(34px,4vw,48px)/1.08 "Manrope";letter-spacing:-2px;margin:0;color:#1b2b24}
+.tierlist-heading>div>p:last-child{max-width:680px;margin:10px 0 0;color:#707a72;font-size:12px;line-height:1.8}
+.tier-fullscreen,.tier-reset{border:1px solid #cfd8ce;background:#fff;color:#2e493a;padding:12px 15px;font-size:9px;font-weight:700;letter-spacing:1px;white-space:nowrap}
+.tier-fullscreen:hover,.tier-reset:hover{background:#263f35;color:#fff;border-color:#263f35}
+.tierlist-board{background:#f4f5f1;border:1px solid #dfe4dc;padding:18px}
+.tier-rows{display:grid;gap:7px}
+.tier-row{display:grid;grid-template-columns:66px 1fr;min-height:75px;border:1px solid #e0e4dc;background:#fff}
+.tier-label{display:grid;place-items:center;font:800 25px "Manrope";color:#24382e}
+.tier-s{background:#e8c8c0}.tier-a{background:#e9d8bd}.tier-b{background:#e8e5c7}.tier-c{background:#dce7d7}.tier-d{background:#d5e0e6}.tier-f{background:#d9d9df}
+.tier-drop{display:flex;align-items:center;align-content:center;flex-wrap:wrap;gap:8px;padding:9px;min-width:0}
+.tier-drop.drag-over,.tier-pool.drag-over{outline:2px dashed #65816d;outline-offset:-3px;background:#eef3ec}
+.tier-placeholder{color:#a0aaa0;font-size:10px;letter-spacing:.3px;padding:5px}
+.tier-pool-wrap{margin-top:17px;border:1px solid #dfe4dc;background:#fff}
+.tier-pool-head{display:flex;justify-content:space-between;gap:10px;padding:12px 14px;border-bottom:1px solid #e6e9e3}
+.tier-pool-head strong{font-size:8px;letter-spacing:1.2px;color:#40584a}
+.tier-pool-head span{font-size:9px;color:#879188}
+.tier-pool{display:flex;flex-wrap:wrap;gap:8px;padding:12px;min-height:64px}
+.tier-item{display:flex;flex-direction:column;align-items:flex-start;gap:3px;max-width:220px;min-height:54px;padding:9px 12px;border:1px solid #dce3da;background:#f7f8f5;color:#293d31;text-align:left;font:600 10px/1.45 "DM Sans";cursor:grab}
+.tier-item:active{cursor:grabbing}.tier-item.selected{outline:2px solid #55745e;outline-offset:1px;background:#edf3eb}
+.tier-item-brand{font-size:7px;font-weight:800;letter-spacing:1px;color:#7a897d}
+.tierlist-controls{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:12px}
+.tier-selection-hint{margin:0;color:#7b877e;font-size:10px}
+.tierlist-footnote{font-size:9px;color:#89948b;margin:10px 0 0}
+.tierlist-fullscreen{position:fixed!important;inset:0!important;z-index:9999!important;width:100vw!important;height:100vh!important;overflow:auto!important;background:#f7f8f5!important;padding:clamp(14px,3vw,40px)!important}
+.tierlist-fullscreen .tierlist-board{max-width:1200px;margin:0 auto}
+.tierlist-fullscreen .tierlist-heading{max-width:1200px;margin:0 auto 24px}
+.tierlist-fullscreen .tierlist-footnote{max-width:1200px;margin:12px auto}
+.tierlist-fullscreen .tier-row{min-height:clamp(68px,10vh,105px)}
+@media(max-width:680px){.tierlist-section{padding:48px 0}.tierlist-heading{align-items:flex-start;flex-direction:column}.tierlist-heading h2{font-size:34px}.tierlist-heading>div>p:last-child{font-size:11px}.tierlist-board{padding:9px}.tier-row{grid-template-columns:45px 1fr;min-height:66px}.tier-label{font-size:21px}.tier-item{max-width:100%;flex:1 1 135px;font-size:9px}.tier-pool-head{align-items:flex-start;flex-direction:column;gap:4px}.tierlist-controls{align-items:flex-start;flex-direction:column}.tierlist-fullscreen{padding:12px!important}.tierlist-fullscreen .tier-row{min-height:65px}}
