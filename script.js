@@ -1,1 +1,1 @@
-(function(){"use strict";var button=document.getElementById("menu-button"),nav=document.querySelector(".header nav");if(button&&nav){button.addEventListener("click",function(){var open=nav.classList.toggle("open");button.setAttribute("aria-expanded",String(open));button.querySelector("b").textContent=open?"−":"＋";});nav.querySelectorAll("a").forEach(function(link){link.addEventListener("click",function(){nav.classList.remove("open");button.setAttribute("aria-expanded","false");button.querySelector("b").textContent="＋";});});}}());
+// Archive is intentionally empty for now.
